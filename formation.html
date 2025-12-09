@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice bootstrap</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.css">
+    
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="Images\Images\photoHabillage.png" class="card-img-top" alt="bureau">
+                </div>
+                <div class="col-md-6">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perspiciatis suscipit aperiam provident ad quidem, voluptatem nostrum! Facere rerum modi atque eum. Sint aliquam neque repudiandae natus eveniet quo possimus similique.
+                    Voluptates hic fugiat doloremque debitis. Facilis veritatis recusandae molestias harum quod, aliquam quidem consequatur asperiores eius fuga, labore consequuntur consectetur error mollitia laboriosam! Tempora necessitatibus assumenda repellat sapiente suscipit aperiam.
+                    Impedit tenetur aliquam totam, sequi voluptates inventore odit vitae rem provident sint, consequuntur eius molestias labore, harum voluptatibus voluptas asperiores. Praesentium vitae eos aut? Laborum nulla exercitationem dolore ex ipsam.
+                    </p>
+                </div>
+            </div>
+        </div>
+                
+
+    </main>
+
+    <footer></footer>
+
+<!-- Script -->
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Charger le header
+        fetch('header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
+            });
+    </script>
+</body>
+</html>

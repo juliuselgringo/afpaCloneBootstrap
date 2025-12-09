@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice bootstrap</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.css">
+    <style>
+        /* Carousel - flèches noires */
+        .carousel-control-prev-icon:hover,
+        .carousel-control-next-icon:hover {
+            filter: invert(1) brightness(0);
+        }
+        /* Fond gris transparent derrière le carousel */
+        .container-bg{
+            background-image: url('Images/Images/photoHabillage.png');
+            background-size: cover;
+            background-position: center;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .carousel-bg {
+            background-color: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            border-radius: 8px;
+            position: relative;
+        }
+
+        #carouselExample{
+            width: 20vw;
+        }
+
+        @media screen and (max-width: 700px) {
+            #carouselExample{
+                width: 70vw;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <div class="container container-bg">
+            <div class="row justify-content-center carousel-bg">
+                <div class="col-auto">
+                    <div id="carouselExample" class="carousel slide mx-auto">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="Images\ReferencesLogos\logo_accenture.png" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="Images\ReferencesLogos\logo_akka.png" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="Images\ReferencesLogos\logo_alteca.png" class="d-block w-100" alt="...">
+                            </div>
+                        </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+    </main>
+
+    <footer></footer>
+
+<!-- Script -->
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Charger le header
+        fetch('header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
+            });
+    </script>
+</body>
+</html>

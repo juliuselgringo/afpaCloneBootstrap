@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice bootstrap</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.css">
+    
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <div class="container-sm mt-5 ms-5">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="card mt-2" style="width: 18rem;">
+                        <img src="Images\Images\photoHabillage.png" class="card-img-top" alt="bureau">
+                        <div class="card-body">
+                            <h5 class="card-title">CDA</h5>
+                            <p class="card-text">Concepteur et développeur d'application</p>
+                            <a href="formation.html" class="btn btn-primary">Voir la formation</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card mt-2" style="width: 18rem;">
+                        <img src="Images\Images\photoHabillage.png" class="card-img-top" alt="bureau">
+                        <div class="card-body">
+                            <h5 class="card-title">CDA</h5>
+                            <p class="card-text">Concepteur et développeur d'application</p>
+                            <a href="formation.html" class="btn btn-primary">Voir la formation</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card mt-2" style="width: 18rem;">
+                        <img src="Images\Images\photoHabillage.png" class="card-img-top" alt="bureau">
+                        <div class="card-body">
+                            <h5 class="card-title">CDA</h5>
+                            <p class="card-text">Concepteur et développeur d'application</p>
+                            <a href="formation.html" class="btn btn-primary">Voir la formation</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>        
+    </main>
+
+    <footer></footer>
+
+<!-- Script -->
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Charger le header
+        fetch('header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
+            });
+    </script>
+</body>
+</html>
